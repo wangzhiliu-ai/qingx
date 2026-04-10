@@ -40,3 +40,5 @@ coverage/
 
 # 可选：如果保留 dist 目录用于 GitHub Pages，则注释掉下面这行
 # dist/
+node_modules/
+app/package-lock.json

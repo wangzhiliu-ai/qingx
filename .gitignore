@@ -25,9 +25,9 @@ yarn-error.log*
 *.log
 logs/
 
-# 临时文件
-tmp/
-temp/
+# 构建输出
+dist/
+build/
 *.tmp
 .cache/
 
